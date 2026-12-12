@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WaYH — الإصدار الاحترافي لواتساب آيفون</title>
+  <meta name="description" content="أداة WaYH لتطوير واتساب آيفون (iOS) — خصوصية كاملة، منع حذف الرسائل، أرشيف وإحصائيات الحالات، تسجيل المكالمات، وثيمات وخطوط عربية." />
+  <meta property="og:title" content="WaYH — الإصدار الاحترافي لواتساب آيفون" />
+  <meta property="og:description" content="حمل أداة WaYH لواتساب iOS مع كود تفعيل مجاني لسنة كاملة!" />
+  <meta property="og:image" content="https://yosrihadi.github.io/WaYH/poster.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #07110d;
+      --bg-card: rgba(255, 255, 255, 0.045);
+      --border: rgba(37, 211, 102, 0.22);
+      --green: #25d366;
+      --green-dark: #10b981;
+      --text: #f3f7f5;
+      --muted: #9db2a7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Cairo', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #0d3a23 0%, #07110d 55%, #040907 100%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 20px 18px 64px;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0 26px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 26px;
+      font-weight: 900;
+      letter-spacing: -0.5px;
+    }
+    .brand span {
+      background: linear-gradient(135deg, #ffffff 30%, #25d366 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .badge-ver {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(37, 211, 102, 0.14);
+      color: var(--green);
+      border: 1px solid var(--border);
+    }
+    .lang-btn {
+      background: var(--bg-card);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 999px;
+      padding: 7px 16px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .lang-btn:hover { border-color: var(--green); color: var(--green); }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 32px;
+      align-items: center;
+      margin-bottom: 42px;
+    }
+    @media (max-width: 820px) {
+      .hero { grid-template-columns: 1fr; text-align: center; }
+      .cta-row, .source-btns { justify-content: center; }
+    }
+    .pill-top {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(37, 211, 102, 0.12);
+      border: 1px solid var(--border);
+      color: #6ee7a0;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(32px, 5vw, 48px);
+      font-weight: 900;
+      line-height: 1.22;
+      margin-bottom: 14px;
+    }
+    h1 .accent { color: var(--green); }
+    .hero-sub {
+      color: var(--muted);
+      font-size: 16.5px;
+      margin-bottom: 24px;
+      max-width: 560px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(135deg, #25d366, #10b981);
+      color: #04150c;
+      font-weight: 800;
+      font-size: 16px;
+      padding: 14px 26px;
+      border-radius: 14px;
+      text-decoration: none;
+      box-shadow: 0 10px 30px rgba(37, 211, 102, 0.3);
+      transition: transform 0.18s, box-shadow 0.18s;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 36px rgba(37, 211, 102, 0.42); }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-card);
+      color: var(--text);
+      border: 1px solid rgba(255,255,255,0.16);
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px 22px;
+      border-radius: 14px;
+      cursor: pointer;
+      font-family: inherit;
+      text-decoration: none;
+      transition: 0.18s;
+    }
+    .btn-secondary:hover { border-color: var(--green); color: var(--green); }
+
+    .promo-card {
+      background: linear-gradient(135deg, rgba(37, 211, 102, 0.14), rgba(16, 185, 129, 0.05));
+      border: 1px solid rgba(37, 211, 102, 0.38);
+      border-radius: 18px;
+      padding: 16px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .promo-title { font-size: 13.5px; color: #86efac; font-weight: 700; }
+    .promo-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: #ffffff;
+      direction: ltr;
+    }
+    .copy-btn {
+      background: rgba(37, 211, 102, 0.2);
+      color: #fff;
+      border: 1px solid var(--green);
+      border-radius: 10px;
+      padding: 8px 16px;
+      font-family: inherit;
+      font-weight: 700;
+      font-size: 13.5px;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    .copy-btn:hover { background: var(--green); color: #04150c; }
+
+    .poster-wrap {
+      position: relative;
+      border-radius: 26px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 40px rgba(37, 211, 102, 0.14);
+    }
+    .poster-wrap img { width: 100%; display: block; }
+
+    .section-title {
+      font-size: 24px;
+      font-weight: 800;
+      margin: 44px 0 18px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .f-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 18px;
+      padding: 20px;
+      backdrop-filter: blur(12px);
+      transition: border-color 0.2s, transform 0.2s;
+    }
+    .f-card:hover { border-color: var(--border); transform: translateY(-2px); }
+    .f-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: rgba(37, 211, 102, 0.13);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+    .f-card h3 { font-size: 17px; font-weight: 800; margin-bottom: 6px; }
+    .f-card p { font-size: 14px; color: var(--muted); }
+
+    .repo-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-top: 14px;
+    }
+    .repo-url {
+      background: rgba(0,0,0,0.35);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13.5px;
+      color: #a7f3d0;
+      direction: ltr;
+      word-break: break-all;
+      margin: 12px 0 16px;
+    }
+    .source-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .s-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.14);
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      font-family: inherit;
+      transition: 0.18s;
+    }
+    .s-btn:hover { border-color: var(--green); color: var(--green); }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13.5px;
+      margin-top: 56px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #10b981;
+      color: #03150b;
+      font-weight: 800;
+      padding: 10px 22px;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: 0.25s;
+      z-index: 99;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <div class="brand">
+        <span>WaYH</span>
+        <span class="badge-ver">v0.0.1</span>
+      </div>
+      <button class="lang-btn" id="langToggle" onclick="toggleLang()">English</button>
+    </nav>
+
+    <section class="hero">
+      <div>
+        <div class="pill-top" data-ar="📱 WhatsApp 26.47.74 · متوافق مع iOS 15+" data-en="📱 WhatsApp 26.47.74 · Compatible with iOS 15+">📱 WhatsApp 26.47.74 · متوافق مع iOS 15+</div>
+        <h1 data-ar="الإصدار الاحترافي لـ <span class='accent'>واتساب آيفون</span>" data-en="The Pro <span class='accent'>WhatsApp</span> Enhancement for iOS">الإصدار الاحترافي لـ <span class="accent">واتساب آيفون</span></h1>
+        <p class="hero-sub" data-ar="تجربة واتساب متكاملة بمميزات شبيهة بأداة واتسي مع إضافات حصرية: خصوصية كاملة، منع حذف الرسائل، أرشيف وإحصائيات الحالات، تسجيل المكالمات، وثيمات وخطوط عربية." data-en="A complete Watusi-style WhatsApp experience packed with exclusive features: full privacy, anti-delete, status archive & insights, auto call recorder, custom themes & Arabic fonts.">تجربة واتساب متكاملة بمميزات شبيهة بأداة واتسي مع إضافات حصرية: خصوصية كاملة، منع حذف الرسائل، أرشيف وإحصائيات الحالات، تسجيل المكالمات، وثيمات وخطوط عربية.</p>
+
+        <div class="cta-row">
+          <a class="btn-primary" href="https://github.com/yosrihadi/WaYH/releases/latest/download/WaYH-v0.0.1.ipa">
+            <span>⬇️</span>
+            <span data-ar="تحميل ملف IPA مباشرة (170 MB)" data-en="Download IPA Directly (170 MB)">تحميل ملف IPA مباشرة (170 MB)</span>
+          </a>
+          <button class="btn-secondary" onclick="copyText('https://yosrihadi.github.io/WaYH/source.json')">
+            <span>📦</span>
+            <span data-ar="نسخ رابط السورس" data-en="Copy Repo URL">نسخ رابط السورس</span>
+          </button>
+        </div>
+
+        <div class="promo-card">
+          <div>
+            <div class="promo-title" data-ar="🎁 كود تفعيل مجاني لسنة كاملة لأول 13,000 مشترك" data-en="🎁 FREE 1-Year Activation Code for 13,000 Users">🎁 كود تفعيل مجاني لسنة كاملة لأول 13,000 مشترك</div>
+            <div class="promo-code">WAYH-L75E-MM9E-CQ3B</div>
+          </div>
+          <button class="copy-btn" onclick="copyText('WAYH-L75E-MM9E-CQ3B')" data-ar="نسخ الكود" data-en="Copy Code">نسخ الكود</button>
+        </div>
+      </div>
+
+      <div class="poster-wrap">
+        <img src="poster.jpg" alt="WaYH Promo Poster" />
+      </div>
+    </section>
+
+    <h2 class="section-title" data-ar="✨ أبرز المميزات" data-en="✨ Key Features">✨ أبرز المميزات</h2>
+    <section class="features-grid">
+      <div class="f-card">
+        <div class="f-icon">👁️</div>
+        <h3 data-ar="خصوصية كاملة" data-en="Full Privacy">خصوصية كاملة</h3>
+        <p data-ar="إخفاء الظهور، تجميد آخر ظهور، إخفاء جاري الكتابة والتسجيل، ومؤشرات القراءة الزرقاء." data-en="Freeze last seen, hide typing & recording indicators, and disable read receipts.">إخفاء الظهور، تجميد آخر ظهور، إخفاء جاري الكتابة والتسجيل، ومؤشرات القراءة الزرقاء.</p>
+      </div>
+      <div class="f-card">
+        <div class="f-icon">🛡️</div>
+        <h3 data-ar="منع حذف الرسائل" data-en="Anti-Delete">منع حذف الرسائل</h3>
+        <p data-ar="الاحتفاظ بالرسائل والحالات المحذوفة من الطرف الآخر مع إشارة واضحة للمحذوف." data-en="Keep deleted messages and statuses from others with clear deleted badges.">الاحتفاظ بالرسائل والحالات المحذوفة من الطرف الآخر مع إشارة واضحة للمحذوف.</p>
+      </div>
+      <div class="f-card">
+        <div class="f-icon">📊</div>
+        <h3 data-ar="أرشيف وإحصائيات الحالات" data-en="Status Archive & Insights">أرشيف وإحصائيات الحالات</h3>
+        <p data-ar="حفظ حالاتك مع المشاهدات والإعجابات، أفضل وقت للنشر، وتحليل كامل لكل مشاهد." data-en="Archive your statuses with viewers, likes, best time to post, and full contact analytics.">حفظ حالاتك مع المشاهدات والإعجابات، أفضل وقت للنشر، وتحليل كامل لكل مشاهد.</p>
+      </div>
+      <div class="f-card">
+        <div class="f-icon">⬇️</div>
+        <h3 data-ar="حفظ حالات الصور والفيديو" data-en="One-Tap Status Saver">حفظ حالات الصور والفيديو</h3>
+        <p data-ar="حفظ أي حالة صورة أو فيديو بجودتها الأصلية مباشرة لألبوم الصور أو الخزنة السرية." data-en="Save any photo or video status in original quality to Photos or Media Vault.">حفظ أي حالة صورة أو فيديو بجودتها الأصلية مباشرة لألبوم الصور أو الخزنة السرية.</p>
+      </div>
+      <div class="f-card">
+        <div class="f-icon">🎙️</div>
+        <h3 data-ar="تسجيل المكالمات تلقائياً" data-en="Auto Call Recorder">تسجيل المكالمات تلقائياً</h3>
+        <p data-ar="تسجيل مكالمات واتساب تلقائياً بجودة عالية مع تبويب مخصص للاستماع والمشاركة." data-en="Automatically record WhatsApp calls in crisp quality with a dedicated Recordings tab.">تسجيل مكالمات واتساب تلقائياً بجودة عالية مع تبويب مخصص للاستماع والمشاركة.</p>
+      </div>
+      <div class="f-card">
+        <div class="f-icon">🎨</div>
+        <h3 data-ar="ثيمات وخطوط عربية" data-en="Themes & Arabic Fonts">ثيمات وخطوط عربية</h3>
+        <p data-ar="مكتبة خطوط Google Fonts بـ 17 خطاً عربياً، ثيمات مخصصة، وخزنة وسائط محمية." data-en="Google Fonts library with 17 Arabic fonts, custom themes, and encrypted Media Vault.">مكتبة خطوط Google Fonts بـ 17 خطاً عربياً، ثيمات مخصصة، وخزنة وسائط محمية.</p>
+      </div>
+    </section>
+
+    <h2 class="section-title" data-ar="📦 إضافة السورس لتطبيقات التوقيع" data-en="📦 Add Repo to Sideload Apps">📦 إضافة السورس لتطبيقات التوقيع</h2>
+    <section class="repo-box">
+      <p style="color: var(--muted); font-size: 14.5px;" data-ar="أضف رابط السورس الرسمي لمتابعة التحديثات تلقائياً داخل ESign أو Feather أو AltStore أو SideStore:" data-en="Add the official repo URL to get automatic updates inside ESign, Feather, AltStore, or SideStore:">أضف رابط السورس الرسمي لمتابعة التحديثات تلقائياً داخل ESign أو Feather أو AltStore أو SideStore:</p>
+      <div class="repo-url">https://yosrihadi.github.io/WaYH/source.json</div>
+      <div class="source-btns">
+        <a class="s-btn" href="altstore://source?url=https://yosrihadi.github.io/WaYH/source.json">➕ AltStore</a>
+        <a class="s-btn" href="sidestore://source?url=https://yosrihadi.github.io/WaYH/source.json">➕ SideStore</a>
+        <a class="s-btn" href="feather://source/https://yosrihadi.github.io/WaYH/source.json">➕ Feather</a>
+        <button class="s-btn" onclick="copyText('https://yosrihadi.github.io/WaYH/source.json')" data-ar="📋 نسخ لـ ESign" data-en="📋 Copy for ESign">📋 نسخ لـ ESign</button>
+      </div>
+    </section>
+
+    <footer>
+      <span data-ar="© 2026 أداة WaYH — تطوير Yosri Hadi · متوافق مع أحدث إصدارات iOS" data-en="© 2026 WaYH — Developed by Yosri Hadi · Compatible with the latest iOS">© 2026 أداة WaYH — تطوير Yosri Hadi · متوافق مع أحدث إصدارات iOS</span>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast">تم النسخ!</div>
+
+  <script>
+    let currentLang = 'ar';
+    function toggleLang() {
+      currentLang = currentLang === 'ar' ? 'en' : 'ar';
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === 'ar' ? 'rtl' : 'ltr';
+      document.getElementById('langToggle').textContent = currentLang === 'ar' ? 'English' : 'العربية';
+      document.querySelectorAll('[data-ar]').forEach(el => {
+        el.innerHTML = el.getAttribute('data-' + currentLang);
+      });
+    }
+    function copyText(txt) {
+      navigator.clipboard.writeText(txt).then(() => {
+        const t = document.getElementById('toast');
+        t.textContent = currentLang === 'ar' ? '✅ تم النسخ بنجاح!' : '✅ Copied to clipboard!';
+        t.classList.add('show');
+        setTimeout(() => t.classList.remove('show'), 2000);
+      });
+    }
+  </script>
+</body>
+</html>
