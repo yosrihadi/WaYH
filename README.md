@@ -6,7 +6,7 @@
 
 <a href="https://github.com/yosrihadi/WaYH/releases/latest"><img src="https://img.shields.io/github/v/release/yosrihadi/WaYH?style=flat-square&amp;label=WaYH&amp;color=078562" alt="أحدث إصدار WaYH"></a>
 <img src="https://img.shields.io/badge/iOS-15.5%2B-22354A?style=flat-square&amp;logo=apple" alt="iOS 15.5+">
-<a href="https://yh.elrazi.co.il/wayh"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fyh.elrazi.co.il%2Fapi%2Fv1%2Fwayh%2Fdownloads%2Fbadge%3Fv%3D3&amp;style=flat-square" alt="إجمالي التحميلات"></a>
+<a href="https://yh.elrazi.co.il/wayh"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fyh.elrazi.co.il%2Fapi%2Fv1%2Fwayh%2Fdownloads%2Fbadge%3Fv%3D4&amp;style=flat-square" alt="إجمالي التحميلات"></a>
 
 <br><br>
 

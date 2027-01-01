@@ -2,7 +2,6 @@ name: Publish WaYH
 on:
   push:
     branches: [main]
-    paths-ignore: ['README.md', '.github/workflows/downloads.yml', '.github/workflows/publish.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -11,6 +10,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
+    # Keep dashboard retries working even when release metadata did not change.
+    if: github.event_name == 'workflow_dispatch' || !startsWith(github.event.head_commit.message, 'docs:')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
