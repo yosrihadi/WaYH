@@ -2,6 +2,7 @@ name: Publish WaYH
 on:
   push:
     branches: [main]
+    paths-ignore: ['README.md', '.github/workflows/downloads.yml', '.github/workflows/publish.yml']
   workflow_dispatch:
 permissions:
   contents: write
