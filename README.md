@@ -1,24 +1,15 @@
-# WaYH — The Pro WhatsApp Enhancement for iOS
+# WaYH
 
-<p align="center">
-  <img src="poster.jpg" width="460" alt="WaYH Promo Poster" />
-</p>
+أداة مجانية لواتساب على الآيفون. يتطلب التثبيت iOS 15.5 أو أحدث وتوقيع ملف IPA.
 
-## 🌐 Official Page
-👉 **https://yosrihadi.github.io/WaYH/**
+[تحميل آخر إصدار](https://yh.elrazi.co.il/wayh/download) · [المميزات وسجل التغييرات](https://yh.elrazi.co.il/wayh) · [صفحة GitHub](https://yosrihadi.github.io/WaYH/)
 
-## 📥 Direct IPA Download
-👉 **https://github.com/yosrihadi/WaYH/releases/latest/download/WaYH-v0.0.1.ipa**
+## مصدر التحديثات
 
-## 📦 Repo Source URL (ESign / Feather / AltStore / SideStore)
+أضف الرابط التالي إلى AltStore أو SideStore أو Feather أو ESign.
+
 ```text
 https://yosrihadi.github.io/WaYH/source.json
 ```
 
-## 🎁 Free 1-Year Activation Code (First 13,000 Users)
-```text
-WAYH-L75E-MM9E-CQ3B
-```
-
----
-*WhatsApp `26.47.74` + WaYH `v0.0.1` · Compatible with iOS 15+*
+يمكن إيقاف إحصائيات التشغيل من إعدادات خصوصية WaYH. إرسال تقارير الأعطال اختياري.

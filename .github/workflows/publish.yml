@@ -1,0 +1,23 @@
+name: Publish WaYH
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: wayh-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify public IPA and publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WAYH_SYNC: ${{ secrets.WAYH_SYNC }}
+        run: python3 .github/publish.py

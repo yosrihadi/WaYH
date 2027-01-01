@@ -1,49 +1,35 @@
 {
-  "name": "WaYH Official Repo",
-  "identifier": "com.yosrihadi.wayh.repo",
-  "subtitle": "Official WaYH releases for WhatsApp iOS",
-  "description": "WaYH — The Pro WhatsApp Enhancement for iPhone (iOS) with Full Privacy, Anti-Delete, Status Archive & Insights, Auto Call Recorder, Themes & Arabic Fonts.",
-  "iconURL": "https://yosrihadi.github.io/WaYH/poster.jpg",
-  "headerURL": "https://yosrihadi.github.io/WaYH/poster.jpg",
-  "website": "https://yosrihadi.github.io/WaYH/",
-  "tintColor": "#10B981",
-  "apps": [
-    {
-      "name": "WaYH (WhatsApp)",
-      "bundleIdentifier": "com.yosrihadi.wa",
-      "developerName": "Yosri Hadi",
-      "subtitle": "WhatsApp 26.47.74 + WaYH v0.0.1",
-      "localizedDescription": "الإصدار الاحترافي لواتساب آيفون:\n• خصوصية كاملة (إخفاء الظهور، جاري الكتابة، والصحين)\n• منع حذف الرسائل والحالات\n• أرشيف وإحصائيات الحالات الكاملة\n• حفظ حالات الصور والفيديو بأعلى جودة\n• تسجيل المكالمات تلقائياً\n• ثيمات مخصصة و17 خط عربي + خزنة وسائط سرية\n\nPro WhatsApp Enhancement for iOS with Full Privacy, Anti-Delete, Status Archive & Insights, One-Tap Status Saver, Auto Call Recorder, Themes & Arabic Fonts.",
-      "iconURL": "https://yosrihadi.github.io/WaYH/poster.jpg",
-      "tintColor": "#10B981",
-      "version": "0.0.1",
-      "versionDate": "2026-12-12",
-      "versionDescription": "WhatsApp 26.47.74 + WaYH v0.0.1 — Full Status Archive & Insights, One-Tap Video/Photo Status Saver, Horizontal Status Cards, Auto Call Recorder, Arabic Fonts & Themes.",
-      "downloadURL": "https://github.com/yosrihadi/WaYH/releases/latest/download/WaYH-v0.0.1.ipa",
-      "size": 178765657,
-      "minOSVersion": "15.0",
-      "versions": [
+    "name": "WaYH Official Repo",
+    "identifier": "com.yosrihadi.wayh.repo",
+    "subtitle": "Official WaYH releases for WhatsApp iOS",
+    "website": "https://yh.elrazi.co.il/wayh",
+    "apps": [
         {
-          "version": "0.0.1",
-          "date": "2026-12-12",
-          "localizedDescription": "WhatsApp 26.47.74 + WaYH v0.0.1 — Full Status Archive & Insights, One-Tap Video/Photo Status Saver, Horizontal Status Cards, Auto Call Recorder, Arabic Fonts & Themes.",
-          "downloadURL": "https://github.com/yosrihadi/WaYH/releases/latest/download/WaYH-v0.0.1.ipa",
-          "size": 178765657,
-          "minOSVersion": "15.0"
+            "name": "WaYH (WhatsApp)",
+            "bundleIdentifier": "com.yosrihadi.wa",
+            "developerName": "Yosri Hadi",
+            "subtitle": "WhatsApp 26.49.75 + WaYH v0.0.2",
+            "localizedDescription": "إصدار WaYH المجاني للجميع. تعمل الأداة دون اشتراك وتبقى متاحة عند انقطاع الشبكة.\nتحديث قائمة Music تلقائياً، ورسائل الصيانة والإعلانات، وإعدادات خصوصية لإحصائيات التشغيل وتقارير الأعطال الاختيارية.",
+            "version": "0.0.2",
+            "versionDate": "2027-01-01",
+            "versionDescription": "إصدار WaYH المجاني للجميع. تعمل الأداة دون اشتراك وتبقى متاحة عند انقطاع الشبكة.\nتحديث قائمة Music تلقائياً، ورسائل الصيانة والإعلانات، وإعدادات خصوصية لإحصائيات التشغيل وتقارير الأعطال الاختيارية.",
+            "downloadURL": "https://yh.elrazi.co.il/wayh/download",
+            "size": 191760148,
+            "tintColor": "#10B981",
+            "minOSVersion": "15.5",
+            "versions": [
+                {
+                    "version": "0.0.2",
+                    "date": "2027-01-01",
+                    "localizedDescription": "إصدار WaYH المجاني للجميع. تعمل الأداة دون اشتراك وتبقى متاحة عند انقطاع الشبكة.\nتحديث قائمة Music تلقائياً، ورسائل الصيانة والإعلانات، وإعدادات خصوصية لإحصائيات التشغيل وتقارير الأعطال الاختيارية.",
+                    "downloadURL": "https://yh.elrazi.co.il/wayh/download",
+                    "size": 191760148,
+                    "minOSVersion": "15.5"
+                }
+            ],
+            "iconURL": "https://yosrihadi.github.io/WaYH/poster.jpg"
         }
-      ]
-    }
-  ],
-  "news": [
-    {
-      "title": "WaYH v0.0.1 is Live!",
-      "identifier": "wayh-v001-launch",
-      "caption": "Free 1-Year Activation Code for 13,000 users: WAYH-L75E-MM9E-CQ3B",
-      "date": "2026-12-12",
-      "tintColor": "#10B981",
-      "imageURL": "https://yosrihadi.github.io/WaYH/poster.jpg",
-      "notify": true,
-      "url": "https://yosrihadi.github.io/WaYH/"
-    }
-  ]
+    ],
+    "news": [],
+    "iconURL": "https://yosrihadi.github.io/WaYH/poster.jpg"
 }
